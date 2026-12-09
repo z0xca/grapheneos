@@ -1,6 +1,9 @@
 GrapheneOS
 ===
 
+> [!NOTE]
+> I vibe coded this. It works for me. I do not support it.
+
 > [!IMPORTANT]
 > This fork is for a Pixel 8 Pro (`husky`) with a faulty `north_therm` sensor.
 > For this phone, use the [fork instructions](docs/fork.md), not the upstream OTA server or installation instructions.
