@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/z0xca/grapheneos/releases/download/2026120601/husky-2026120601-2565a35-rootless.zip",
-    "location_csig": "https://github.com/z0xca/grapheneos/releases/download/2026120601/husky-2026120601-2565a35-rootless.zip.csig"
+    "location_ota": "https://github.com/z0xca/grapheneos/releases/download/2026121001/husky-2026121001-68c3288-rootless.zip",
+    "location_csig": "https://github.com/z0xca/grapheneos/releases/download/2026121001/husky-2026121001-68c3288-rootless.zip.csig"
   }
 }
